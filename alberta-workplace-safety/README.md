@@ -4,9 +4,11 @@
 
 An end-to-end business intelligence case study examining Alberta occupational health and safety employer records from 2020–2024. Built to make annual injury patterns, claim volumes and fatality composition accessible to stakeholders while preserving the limitations of the source.
 
-![Static portfolio preview of the workplace safety dashboard](dashboard-preview.svg)
+## Original dashboard preview
 
-> This is a static portfolio summary reconstructed from the report's displayed results, not a live Power BI report or a pixel-for-pixel screenshot. Counts in the annual and Top 5 charts are rounded.
+![Original Power BI Desktop dashboard screenshot: six KPI cards, three slicers, line chart, Top 5 industry bar chart, donut chart and industry matrix](Alberta_OHS_Dashboard_Preview.png)
+
+> This is the author's actual Power BI Desktop screenshot, cropped to the report canvas. It was captured before the misleading 122 centre label was switched off; the submitted PBIX has the centre value disabled. The image and PBIX are pending binary upload to this folder. No reconstructed dashboard is presented as the original.
 
 ## Executive summary
 
@@ -56,7 +58,7 @@ The raw workbook is not republished here. Consult the source's terms of use befo
 
 ### Power BI file
 
-The original `Alberta_OHS_Analytics.pbix` was inspected locally. Its report configuration confirms the visual bindings, ascending year sort, Top 5 filter and disabled donut centre value. The binary is **not yet uploaded** to this repository; the connected publishing interface accepts text files but cannot transfer this local binary. Once uploaded, it can be downloaded and opened in Power BI Desktop without a Power BI Service account. Refreshing may require updating the Excel source path.
+The original `Alberta_OHS_Analytics.pbix` (16,902,288 bytes) was inspected locally. Its saved report contains six cards, three slicers, a line chart, a clustered bar chart, a donut chart, an industry matrix, and the report heading. The binary upload is pending because the connected GitHub tools cannot transfer the original attachment directly. After both original files are uploaded to this folder, [download the PBIX](Alberta_OHS_Analytics.pbix) and open it in Power BI Desktop; no work email is required. Refreshing may require updating the Excel source path.
 
 SHA-256 of the submitted original: `6f73f02fe29647d61b9023c38fcdfe86c8f5a4dd339538e7a92291bf2ef74ee4`.
 
