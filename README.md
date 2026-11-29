@@ -6,7 +6,7 @@ A collection of business-intelligence case studies focused on dashboard design, 
 
 ### Alberta Workplace Safety Analytics (Power BI)
 
-[![Alberta workplace safety report — static portfolio preview](alberta-workplace-safety/dashboard-preview.svg)](alberta-workplace-safety/README.md)
+[![Original Alberta Power BI dashboard screenshot (binary upload pending)](alberta-workplace-safety/Alberta_OHS_Dashboard_Preview.png)](alberta-workplace-safety/README.md)
 
 **2020–2024 · 841,761 source records · 236,365 distinct employers**
 
@@ -59,7 +59,7 @@ Power Query transformations, a year dimension, six DAX KPIs, interactive slicers
 
 ## How to Review the Work
 
-1. For the Alberta Power BI case study, start with its [static preview and documentation](alberta-workplace-safety/README.md). For Tableau projects, review the PowerPoint files for a quick summary of each dashboard.
+1. For the Alberta Power BI case study, start with its [original dashboard and documentation](alberta-workplace-safety/README.md). For Tableau projects, review the PowerPoint files for a quick summary of each dashboard.
 2. Download the corresponding `.twbx` file.
 3. Open the workbook using Tableau Desktop or Tableau Public.
 4. Use the filters and interactive views to explore the underlying analysis.
