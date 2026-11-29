@@ -30,7 +30,7 @@ Raw claim volumes do not establish which industries are most dangerous. Exposure
 - Annual injury trends, sorted chronologically.
 - Dynamic Top 5 industry ranking by lost-time claims, with exposure and disabling injuries in tooltips.
 - Fatalities by recorded cause, reconciled against the total.
-- Industry matrix for granular comparison and drill-through of numerical results at the available industry aggregation level (not an event-level drill-through page).
+- Industry matrix for detailed numerical comparisons at the available industry aggregation level.
 - One 1920 × 1080 Power BI report page; two model tables, `Fact_Injury` and `Dim_Year`.
 
 ## Engineering workflow
