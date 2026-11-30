@@ -6,8 +6,6 @@ A collection of business-intelligence case studies focused on dashboard design, 
 
 ### Alberta Workplace Safety Analytics (Power BI)
 
-[![Original Alberta Power BI dashboard screenshot (binary upload pending)](alberta-workplace-safety/Alberta_OHS_Dashboard_Preview.png)](alberta-workplace-safety/README.md)
-
 **2020–2024 · 841,761 source records · 236,365 distinct employers**
 
 Power Query transformations, a year dimension, six DAX KPIs, interactive slicers, annual trends, Top N industry ranking and fatality reconciliation. Includes a documented COUNT-to-SUM data-quality correction and reporting limitations.
@@ -59,7 +57,7 @@ Power Query transformations, a year dimension, six DAX KPIs, interactive slicers
 
 ## How to Review the Work
 
-1. For the Alberta Power BI case study, start with its [original dashboard and documentation](alberta-workplace-safety/README.md). For Tableau projects, review the PowerPoint files for a quick summary of each dashboard.
+1. For the Alberta Power BI case study, start with its [case study and documentation](alberta-workplace-safety/README.md). For Tableau projects, review the PowerPoint files for a quick summary of each dashboard.
 2. Download the corresponding `.twbx` file.
 3. Open the workbook using Tableau Desktop or Tableau Public.
 4. Use the filters and interactive views to explore the underlying analysis.
@@ -100,6 +98,6 @@ This renders saved notebook outputs without rerunning model training or external
 
 Evidence status: historical outputs or implementation only. Numerical findings are limited to the original artifacts; no new model performance is claimed.
 
-The `research/` folder contains a professional static reading edition. The Pages workflow deploys it after GitHub Pages is enabled with **GitHub Actions** as the publishing source. Intended URL: `https://adeen1607.github.io/BI-DASHBOARDS/`. Deployment status must be checked in Actions before treating that address as live.
+The research workflow validates required report files and local HTML links, and packages a browser-ready `research-edition` artifact. Read the Markdown report directly on GitHub or download the artifact from [Actions](https://github.com/Adeen1607/BI-DASHBOARDS/actions). Live deployment requires Settings → Pages → GitHub Actions; a passing validation run does not imply a live website.
 
 <!-- research-edition:end -->
