@@ -6,9 +6,9 @@ An end-to-end business intelligence case study examining Alberta occupational he
 
 ## Original dashboard preview
 
-![Original Power BI Desktop dashboard screenshot: six KPI cards, three slicers, line chart, Top 5 industry bar chart, donut chart and industry matrix](Alberta_OHS_Dashboard_Preview.png)
+The original dashboard screenshot and PBIX are awaiting binary upload. The report's documented visual configuration and validation results are available below.
 
-> This is the author's actual Power BI Desktop screenshot, cropped to the report canvas. It was captured before the misleading 122 centre label was switched off; the submitted PBIX has the centre value disabled. The image and PBIX are pending binary upload to this folder. No reconstructed dashboard is presented as the original.
+
 
 ## Executive summary
 
@@ -58,7 +58,7 @@ The raw workbook is not republished here. Consult the source's terms of use befo
 
 ### Power BI file
 
-The original `Alberta_OHS_Analytics.pbix` (16,902,288 bytes) was inspected locally. Its saved report contains six cards, three slicers, a line chart, a clustered bar chart, a donut chart, an industry matrix, and the report heading. The binary upload is pending because the connected GitHub tools cannot transfer the original attachment directly. After both original files are uploaded to this folder, [download the PBIX](Alberta_OHS_Analytics.pbix) and open it in Power BI Desktop; no work email is required. Refreshing may require updating the Excel source path.
+The original `Alberta_OHS_Analytics.pbix` (16,902,288 bytes) was inspected locally. Its saved report contains six cards, three slicers, a line chart, a clustered bar chart, a donut chart, an industry matrix, and the report heading. The binary upload is pending because the connected GitHub tools cannot transfer the original attachment directly. After both original files are uploaded to this folder, download the PBIX and open it in Power BI Desktop; no work email is required. Refreshing may require updating the Excel source path.
 
 SHA-256 of the submitted original: `6f73f02fe29647d61b9023c38fcdfe86c8f5a4dd339538e7a92291bf2ef74ee4`.
 
